@@ -201,3 +201,7 @@ Gradle Wrapper скачает зависимости. Тесты регистр�
 <!-- END BUG INDEX -->
 
 </details>
+
+<p align="center">
+  <img src="pictures/toad.png" width="240" alt="Сидит">
+</p>
